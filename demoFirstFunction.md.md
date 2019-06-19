@@ -10,7 +10,7 @@
 Пример реализации функции:
 </p>
 <pre>
-package ru.grw.demo.avalanche;
+package ru.funsys.demo.avalanche;
 
 import java.util.Hashtable;
 
@@ -54,7 +54,7 @@ public class DemoFunction {
 Для подключения класса функции необходимо добавить в конфигурационный файл секцию:
 </p>
 <pre class="displayxml">
-	&lt;function <keyword>class=</keyword><string>"ru.grw.demo.avalanche.DemoFunction"</string> <keyword>name=</keyword><string>"info-function"</string> /&gt;
+	&lt;function <keyword>class=</keyword><string>"ru.funsys.demo.avalanche.DemoFunction"</string> <keyword>name=</keyword><string>"info-function"</string> /&gt;
 </pre>
 <p>
 Где, атрибут <b>name</b> определяет имя функции, под которым экземпляр класса DemoFunction
