@@ -6,7 +6,7 @@
 <ol>
 <li>Первое приложение - вызов локальной функции
 <ul>
-<li><a href="firstFunction.html">Реализация функции</a></li>
+<li><a href="demo-firstFunction">Реализация функции</a></li>
 <li><a href="firstAdapter.html">Реализация адаптера</a></li>
 <li><a href="firstApplication.html">Реализация приложения</a></li>
 <li><a href="firstJSP.html">Реализация JSP-страницы</a></li>
