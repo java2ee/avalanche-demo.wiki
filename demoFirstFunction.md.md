@@ -1,24 +1,18 @@
-<html>
-<body>
-<h1>Реализация функции</h1>
+# Реализация функции
 
-<p>
 В качестве функции может быть использован любой класс, имеющий конструктор по умолчанию (без параметров).
-</p>
 
-<p>
 Пример реализации функции:
-</p>
-<pre>
+```java
 package ru.funsys.demo.avalanche;
 
 import java.util.Hashtable;
 
 /**
-&nbsp;\* Демонстрационный класс реализации функции
-&nbsp;\* 
-&nbsp;\* @author Валерий Лиховских
-&nbsp;*/
+ * Демонстрационный класс реализации функции
+ * 
+ * @author Валерий Лиховских
+ */
 public class DemoFunction {
 
 	String process = ManagementFactory.getRuntimeMXBean().getName();
@@ -39,8 +33,8 @@ public class DemoFunction {
 	 * 
 	 * @return именованный список с параметрами ОС
 	 */
-	public Hashtable&lt;String, String&gt; getInfo() {
-		Hashtable&lt;String, String&gt; result = new Hashtable&lt;String, String&gt;();
+	public Hashtable<String, String> getInfo() {
+		Hashtable<String, String> result = new Hashtable<String, String>();
 		result.put("os.name", System.getProperty("os.name"));
 		result.put("os.version", System.getProperty("os.version"));
 		result.put("PID@name", process);
@@ -48,18 +42,14 @@ public class DemoFunction {
 	}
 	
 }
-</pre>
+```
 
-<p>
 Для подключения класса функции необходимо добавить в конфигурационный файл секцию:
-</p>
-<pre class="displayxml">
-	&lt;function <keyword>class=</keyword><string>"ru.funsys.demo.avalanche.DemoFunction"</string> <keyword>name=</keyword><string>"info-function"</string> /&gt;
-</pre>
-<p>
+
+```xml
+<function class="ru.funsys.demo.avalanche.DemoFunction" name="info-function" />
+```
+
 Где, атрибут <b>name</b> определяет имя функции, под которым экземпляр класса DemoFunction
 будет известен функциональной системе.
-</p>
 
-</body>
-</html>
