@@ -61,7 +61,5 @@ public class DemoFunction {
 будет известен функциональной системе.
 </p>
 
-
-
 </body>
 </html>
