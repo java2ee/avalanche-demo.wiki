@@ -34,7 +34,7 @@ public interface DemoAdapter {
 &lt;application&gt; приведена в описании "Реализация приложения").
 
 ```xml
-	<adapter class="ru.funsys.demo.avalanche.DemoAdapter" name="info" uri="info-function" />
+<adapter class="ru.funsys.demo.avalanche.DemoAdapter" name="info" uri="info-function" />
 ```
 
 Где, атрибут <b>name</b> определяет имя адаптера, под которым экземпляр класса DemoAdapter
@@ -46,7 +46,7 @@ public interface DemoAdapter {
 
 Пример адресации удаленной функции:
 ```xml
-	<adapter class="ru.funsys.avalanche.DemoAdapter" name="info" uri="rmi-interface/info" >
+<adapter class="ru.funsys.avalanche.DemoAdapter" name="info" uri="rmi-interface/info" >
 ```
 
 </body>
