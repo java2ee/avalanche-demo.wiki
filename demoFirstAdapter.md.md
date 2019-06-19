@@ -9,7 +9,7 @@
 
 Пример декларации адаптера для функции (класса) DemoFunction:
 
-<pre>
+```java
 package ru.funsys.demo.avalanche;
 
 import java.util.Hashtable;
@@ -17,24 +17,25 @@ import java.util.Hashtable;
 import ru.funsys.avalanche.AvalancheRemote;
 
 /**
-&nbsp;* Определение адаптера 
-&nbsp;* 
-&nbsp;* @author Валерий Лиховских
-&nbsp;*
-&nbsp;*/
+ * Определение адаптера 
+ * 
+ * @author Валерий Лиховских
+ *
+ */
 public interface DemoAdapter {
 
-	public Hashtable&lt;String, String&gt; getInfo() throws AvalancheRemote;
+	public Hashtable<String, String> getInfo() throws AvalancheRemote;
 	
 }
-</pre>
+```
+
 Адаптеры используются классами приложений. Для подключения адаптера в приложении необходимо добавить 
 в конфигурационный файл в секцию &lt;application&gt; секцию &lt;adapter&gt; (полностью секция
 &lt;application&gt; приведена в описании "Реализация приложения").
 
-<pre>
-	&lt;adapter class="ru.funsys.demo.avalanche.DemoAdapter" name="info" uri="info-function"</string> /&gt;
-</pre>
+```xml
+	<adapter class="ru.funsys.demo.avalanche.DemoAdapter" name="info" uri="info-function" />
+```
 
 Где, атрибут <b>name</b> определяет имя адаптера, под которым экземпляр класса DemoAdapter
 будет известен классу приложения. Атрибут <b>uri</b> определяет имя локальной или удаленной функции.
@@ -44,9 +45,9 @@ public interface DemoAdapter {
 значение атрибута <b>name</b> удаленной функции, опубликованной в удаленном коннекторе.
 
 Пример адресации удаленной функции:
-<pre>
-	&lt;adapter class="ru.funsys.avalanche.DemoAdapter" name="info" uri="rmi-interface/info" /&gt;
-</pre>
+```xml
+	<adapter class="ru.funsys.avalanche.DemoAdapter" name="info" uri="rmi-interface/info" >
+```
 
 </body>
 </html>
