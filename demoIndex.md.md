@@ -26,10 +26,10 @@
 </ul>
 <li>Каскадный вызов функции
 <ul>
-<li><a href="cascadeFunction.html">Реализация каскадной функции</a></li>
-<li><a href="cascadeConfiguration.html">Конфигурирование приложения</a></li>
-<li><a href="cascadeJSP.html">Реализация JSP-страницы</a></li>
-<li><a href="cascade.jsp">Пример выполнения</a></li>
+<li><a href="demoCascadeFunction.md">Реализация каскадной функции</a></li>
+<li><a href="demoCascadeConfiguration.md">Конфигурирование приложения</a></li>
+<li><a href="demoCascadeJSP.md">Реализация JSP-страницы</a></li>
+<li><a href="demoCascade.md">Пример выполнения</a></li>
 </ul>
 <li>HADR интерфейс
 <ul>
