@@ -6,12 +6,12 @@
 <ol>
 <li>Первое приложение - вызов локальной функции
 <ul>
-<li><a href="demo-firstFunction">Реализация функции</a></li>
-<li><a href="firstAdapter.html">Реализация адаптера</a></li>
-<li><a href="firstApplication.html">Реализация приложения</a></li>
-<li><a href="firstJSP.html">Реализация JSP-страницы</a></li>
-<li><a href="firstConfiguration.html">Конфигурационные файлы приложения</a></li>
-<li><a href="first.jsp">Пример выполнения</a></li>
+<li><a href="demoFirstFunction.md">Реализация функции</a></li>
+<li><a href="demoFirstAdapter.md">Реализация адаптера</a></li>
+<li><a href="demoFirstApplication.md">Реализация приложения</a></li>
+<li><a href="demoFirstJSP.md">Реализация JSP-страницы</a></li>
+<li><a href="demoFirstConfiguration.md">Конфигурационные файлы приложения</a></li>
+<li><a href="demoFirst.md">Пример выполнения</a></li>
 </ul>
 <li>Приложение - вызов удаленной функции
 <ul>
